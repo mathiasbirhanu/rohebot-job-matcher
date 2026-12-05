@@ -215,5 +215,4 @@ From `backend`:
 powershell
 .\.venv\Scripts\python.exe -m compileall -q app migrations
 
-#   r o h e b o t - j o b - m a t c h e r  
- 
+.\.venv\Scripts\uvicorn.exe app.main:app --reload --port 8000
